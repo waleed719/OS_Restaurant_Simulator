@@ -1,0 +1,6 @@
+/home/waleedqamar/Documents/OS_project/build/CMakeFiles/restaurant_core.dir
+/home/waleedqamar/Documents/OS_project/build/CMakeFiles/restaurant_sim.dir
+/home/waleedqamar/Documents/OS_project/build/CMakeFiles/restaurant_tests.dir
+/home/waleedqamar/Documents/OS_project/build/CMakeFiles/test.dir
+/home/waleedqamar/Documents/OS_project/build/CMakeFiles/edit_cache.dir
+/home/waleedqamar/Documents/OS_project/build/CMakeFiles/rebuild_cache.dir

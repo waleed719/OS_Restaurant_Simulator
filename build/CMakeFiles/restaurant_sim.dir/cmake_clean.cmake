@@ -1,0 +1,40 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/restaurant_sim.dir/link.d"
+  "CMakeFiles/restaurant_sim.dir/external/imgui/backends/imgui_impl_glfw.cpp.o"
+  "CMakeFiles/restaurant_sim.dir/external/imgui/backends/imgui_impl_glfw.cpp.o.d"
+  "CMakeFiles/restaurant_sim.dir/external/imgui/backends/imgui_impl_opengl3.cpp.o"
+  "CMakeFiles/restaurant_sim.dir/external/imgui/backends/imgui_impl_opengl3.cpp.o.d"
+  "CMakeFiles/restaurant_sim.dir/external/imgui/imgui.cpp.o"
+  "CMakeFiles/restaurant_sim.dir/external/imgui/imgui.cpp.o.d"
+  "CMakeFiles/restaurant_sim.dir/external/imgui/imgui_demo.cpp.o"
+  "CMakeFiles/restaurant_sim.dir/external/imgui/imgui_demo.cpp.o.d"
+  "CMakeFiles/restaurant_sim.dir/external/imgui/imgui_draw.cpp.o"
+  "CMakeFiles/restaurant_sim.dir/external/imgui/imgui_draw.cpp.o.d"
+  "CMakeFiles/restaurant_sim.dir/external/imgui/imgui_tables.cpp.o"
+  "CMakeFiles/restaurant_sim.dir/external/imgui/imgui_tables.cpp.o.d"
+  "CMakeFiles/restaurant_sim.dir/external/imgui/imgui_widgets.cpp.o"
+  "CMakeFiles/restaurant_sim.dir/external/imgui/imgui_widgets.cpp.o.d"
+  "CMakeFiles/restaurant_sim.dir/src/main.cpp.o"
+  "CMakeFiles/restaurant_sim.dir/src/main.cpp.o.d"
+  "CMakeFiles/restaurant_sim.dir/src/view/CustomerStatusView.cpp.o"
+  "CMakeFiles/restaurant_sim.dir/src/view/CustomerStatusView.cpp.o.d"
+  "CMakeFiles/restaurant_sim.dir/src/view/LogView.cpp.o"
+  "CMakeFiles/restaurant_sim.dir/src/view/LogView.cpp.o.d"
+  "CMakeFiles/restaurant_sim.dir/src/view/MainView.cpp.o"
+  "CMakeFiles/restaurant_sim.dir/src/view/MainView.cpp.o.d"
+  "CMakeFiles/restaurant_sim.dir/src/view/OrderQueueView.cpp.o"
+  "CMakeFiles/restaurant_sim.dir/src/view/OrderQueueView.cpp.o.d"
+  "CMakeFiles/restaurant_sim.dir/src/view/RestaurantView.cpp.o"
+  "CMakeFiles/restaurant_sim.dir/src/view/RestaurantView.cpp.o.d"
+  "CMakeFiles/restaurant_sim.dir/src/view/SchedulingView.cpp.o"
+  "CMakeFiles/restaurant_sim.dir/src/view/SchedulingView.cpp.o.d"
+  "CMakeFiles/restaurant_sim.dir/src/view/StatisticsView.cpp.o"
+  "CMakeFiles/restaurant_sim.dir/src/view/StatisticsView.cpp.o.d"
+  "restaurant_sim"
+  "restaurant_sim.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/restaurant_sim.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

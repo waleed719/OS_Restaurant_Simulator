@@ -1,0 +1,170 @@
+[
+{
+  "directory": "/home/waleedqamar/Documents/OS_project/build",
+  "command": "/usr/bin/c++  -I/home/waleedqamar/Documents/OS_project/src -I/home/waleedqamar/Documents/OS_project/external/imgui -I/home/waleedqamar/Documents/OS_project/external/imgui/backends -std=gnu++20 -o CMakeFiles/restaurant_core.dir/src/model/Menu.cpp.o -c /home/waleedqamar/Documents/OS_project/src/model/Menu.cpp",
+  "file": "/home/waleedqamar/Documents/OS_project/src/model/Menu.cpp",
+  "output": "CMakeFiles/restaurant_core.dir/src/model/Menu.cpp.o"
+},
+{
+  "directory": "/home/waleedqamar/Documents/OS_project/build",
+  "command": "/usr/bin/c++  -I/home/waleedqamar/Documents/OS_project/src -I/home/waleedqamar/Documents/OS_project/external/imgui -I/home/waleedqamar/Documents/OS_project/external/imgui/backends -std=gnu++20 -o CMakeFiles/restaurant_core.dir/src/model/Order.cpp.o -c /home/waleedqamar/Documents/OS_project/src/model/Order.cpp",
+  "file": "/home/waleedqamar/Documents/OS_project/src/model/Order.cpp",
+  "output": "CMakeFiles/restaurant_core.dir/src/model/Order.cpp.o"
+},
+{
+  "directory": "/home/waleedqamar/Documents/OS_project/build",
+  "command": "/usr/bin/c++  -I/home/waleedqamar/Documents/OS_project/src -I/home/waleedqamar/Documents/OS_project/external/imgui -I/home/waleedqamar/Documents/OS_project/external/imgui/backends -std=gnu++20 -o CMakeFiles/restaurant_core.dir/src/model/Customer.cpp.o -c /home/waleedqamar/Documents/OS_project/src/model/Customer.cpp",
+  "file": "/home/waleedqamar/Documents/OS_project/src/model/Customer.cpp",
+  "output": "CMakeFiles/restaurant_core.dir/src/model/Customer.cpp.o"
+},
+{
+  "directory": "/home/waleedqamar/Documents/OS_project/build",
+  "command": "/usr/bin/c++  -I/home/waleedqamar/Documents/OS_project/src -I/home/waleedqamar/Documents/OS_project/external/imgui -I/home/waleedqamar/Documents/OS_project/external/imgui/backends -std=gnu++20 -o CMakeFiles/restaurant_core.dir/src/model/Kitchen.cpp.o -c /home/waleedqamar/Documents/OS_project/src/model/Kitchen.cpp",
+  "file": "/home/waleedqamar/Documents/OS_project/src/model/Kitchen.cpp",
+  "output": "CMakeFiles/restaurant_core.dir/src/model/Kitchen.cpp.o"
+},
+{
+  "directory": "/home/waleedqamar/Documents/OS_project/build",
+  "command": "/usr/bin/c++  -I/home/waleedqamar/Documents/OS_project/src -I/home/waleedqamar/Documents/OS_project/external/imgui -I/home/waleedqamar/Documents/OS_project/external/imgui/backends -std=gnu++20 -o CMakeFiles/restaurant_core.dir/src/model/Scheduler.cpp.o -c /home/waleedqamar/Documents/OS_project/src/model/Scheduler.cpp",
+  "file": "/home/waleedqamar/Documents/OS_project/src/model/Scheduler.cpp",
+  "output": "CMakeFiles/restaurant_core.dir/src/model/Scheduler.cpp.o"
+},
+{
+  "directory": "/home/waleedqamar/Documents/OS_project/build",
+  "command": "/usr/bin/c++  -I/home/waleedqamar/Documents/OS_project/src -I/home/waleedqamar/Documents/OS_project/external/imgui -I/home/waleedqamar/Documents/OS_project/external/imgui/backends -std=gnu++20 -o CMakeFiles/restaurant_core.dir/src/controller/SimulationController.cpp.o -c /home/waleedqamar/Documents/OS_project/src/controller/SimulationController.cpp",
+  "file": "/home/waleedqamar/Documents/OS_project/src/controller/SimulationController.cpp",
+  "output": "CMakeFiles/restaurant_core.dir/src/controller/SimulationController.cpp.o"
+},
+{
+  "directory": "/home/waleedqamar/Documents/OS_project/build",
+  "command": "/usr/bin/c++  -I/home/waleedqamar/Documents/OS_project/src -I/home/waleedqamar/Documents/OS_project/external/imgui -I/home/waleedqamar/Documents/OS_project/external/imgui/backends -std=gnu++20 -o CMakeFiles/restaurant_core.dir/src/controller/CustomerController.cpp.o -c /home/waleedqamar/Documents/OS_project/src/controller/CustomerController.cpp",
+  "file": "/home/waleedqamar/Documents/OS_project/src/controller/CustomerController.cpp",
+  "output": "CMakeFiles/restaurant_core.dir/src/controller/CustomerController.cpp.o"
+},
+{
+  "directory": "/home/waleedqamar/Documents/OS_project/build",
+  "command": "/usr/bin/c++  -I/home/waleedqamar/Documents/OS_project/src -I/home/waleedqamar/Documents/OS_project/external/imgui -I/home/waleedqamar/Documents/OS_project/external/imgui/backends -std=gnu++20 -o CMakeFiles/restaurant_core.dir/src/controller/KitchenController.cpp.o -c /home/waleedqamar/Documents/OS_project/src/controller/KitchenController.cpp",
+  "file": "/home/waleedqamar/Documents/OS_project/src/controller/KitchenController.cpp",
+  "output": "CMakeFiles/restaurant_core.dir/src/controller/KitchenController.cpp.o"
+},
+{
+  "directory": "/home/waleedqamar/Documents/OS_project/build",
+  "command": "/usr/bin/c++  -I/home/waleedqamar/Documents/OS_project/src -I/home/waleedqamar/Documents/OS_project/external/imgui -I/home/waleedqamar/Documents/OS_project/external/imgui/backends -std=gnu++20 -o CMakeFiles/restaurant_core.dir/src/controller/SchedulerController.cpp.o -c /home/waleedqamar/Documents/OS_project/src/controller/SchedulerController.cpp",
+  "file": "/home/waleedqamar/Documents/OS_project/src/controller/SchedulerController.cpp",
+  "output": "CMakeFiles/restaurant_core.dir/src/controller/SchedulerController.cpp.o"
+},
+{
+  "directory": "/home/waleedqamar/Documents/OS_project/build",
+  "command": "/usr/bin/c++  -I/home/waleedqamar/Documents/OS_project/src -I/home/waleedqamar/Documents/OS_project/external/imgui -I/home/waleedqamar/Documents/OS_project/external/imgui/backends -std=gnu++20 -o CMakeFiles/restaurant_sim.dir/src/main.cpp.o -c /home/waleedqamar/Documents/OS_project/src/main.cpp",
+  "file": "/home/waleedqamar/Documents/OS_project/src/main.cpp",
+  "output": "CMakeFiles/restaurant_sim.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/waleedqamar/Documents/OS_project/build",
+  "command": "/usr/bin/c++  -I/home/waleedqamar/Documents/OS_project/src -I/home/waleedqamar/Documents/OS_project/external/imgui -I/home/waleedqamar/Documents/OS_project/external/imgui/backends -std=gnu++20 -o CMakeFiles/restaurant_sim.dir/src/view/MainView.cpp.o -c /home/waleedqamar/Documents/OS_project/src/view/MainView.cpp",
+  "file": "/home/waleedqamar/Documents/OS_project/src/view/MainView.cpp",
+  "output": "CMakeFiles/restaurant_sim.dir/src/view/MainView.cpp.o"
+},
+{
+  "directory": "/home/waleedqamar/Documents/OS_project/build",
+  "command": "/usr/bin/c++  -I/home/waleedqamar/Documents/OS_project/src -I/home/waleedqamar/Documents/OS_project/external/imgui -I/home/waleedqamar/Documents/OS_project/external/imgui/backends -std=gnu++20 -o CMakeFiles/restaurant_sim.dir/src/view/RestaurantView.cpp.o -c /home/waleedqamar/Documents/OS_project/src/view/RestaurantView.cpp",
+  "file": "/home/waleedqamar/Documents/OS_project/src/view/RestaurantView.cpp",
+  "output": "CMakeFiles/restaurant_sim.dir/src/view/RestaurantView.cpp.o"
+},
+{
+  "directory": "/home/waleedqamar/Documents/OS_project/build",
+  "command": "/usr/bin/c++  -I/home/waleedqamar/Documents/OS_project/src -I/home/waleedqamar/Documents/OS_project/external/imgui -I/home/waleedqamar/Documents/OS_project/external/imgui/backends -std=gnu++20 -o CMakeFiles/restaurant_sim.dir/src/view/OrderQueueView.cpp.o -c /home/waleedqamar/Documents/OS_project/src/view/OrderQueueView.cpp",
+  "file": "/home/waleedqamar/Documents/OS_project/src/view/OrderQueueView.cpp",
+  "output": "CMakeFiles/restaurant_sim.dir/src/view/OrderQueueView.cpp.o"
+},
+{
+  "directory": "/home/waleedqamar/Documents/OS_project/build",
+  "command": "/usr/bin/c++  -I/home/waleedqamar/Documents/OS_project/src -I/home/waleedqamar/Documents/OS_project/external/imgui -I/home/waleedqamar/Documents/OS_project/external/imgui/backends -std=gnu++20 -o CMakeFiles/restaurant_sim.dir/src/view/CustomerStatusView.cpp.o -c /home/waleedqamar/Documents/OS_project/src/view/CustomerStatusView.cpp",
+  "file": "/home/waleedqamar/Documents/OS_project/src/view/CustomerStatusView.cpp",
+  "output": "CMakeFiles/restaurant_sim.dir/src/view/CustomerStatusView.cpp.o"
+},
+{
+  "directory": "/home/waleedqamar/Documents/OS_project/build",
+  "command": "/usr/bin/c++  -I/home/waleedqamar/Documents/OS_project/src -I/home/waleedqamar/Documents/OS_project/external/imgui -I/home/waleedqamar/Documents/OS_project/external/imgui/backends -std=gnu++20 -o CMakeFiles/restaurant_sim.dir/src/view/SchedulingView.cpp.o -c /home/waleedqamar/Documents/OS_project/src/view/SchedulingView.cpp",
+  "file": "/home/waleedqamar/Documents/OS_project/src/view/SchedulingView.cpp",
+  "output": "CMakeFiles/restaurant_sim.dir/src/view/SchedulingView.cpp.o"
+},
+{
+  "directory": "/home/waleedqamar/Documents/OS_project/build",
+  "command": "/usr/bin/c++  -I/home/waleedqamar/Documents/OS_project/src -I/home/waleedqamar/Documents/OS_project/external/imgui -I/home/waleedqamar/Documents/OS_project/external/imgui/backends -std=gnu++20 -o CMakeFiles/restaurant_sim.dir/src/view/StatisticsView.cpp.o -c /home/waleedqamar/Documents/OS_project/src/view/StatisticsView.cpp",
+  "file": "/home/waleedqamar/Documents/OS_project/src/view/StatisticsView.cpp",
+  "output": "CMakeFiles/restaurant_sim.dir/src/view/StatisticsView.cpp.o"
+},
+{
+  "directory": "/home/waleedqamar/Documents/OS_project/build",
+  "command": "/usr/bin/c++  -I/home/waleedqamar/Documents/OS_project/src -I/home/waleedqamar/Documents/OS_project/external/imgui -I/home/waleedqamar/Documents/OS_project/external/imgui/backends -std=gnu++20 -o CMakeFiles/restaurant_sim.dir/src/view/LogView.cpp.o -c /home/waleedqamar/Documents/OS_project/src/view/LogView.cpp",
+  "file": "/home/waleedqamar/Documents/OS_project/src/view/LogView.cpp",
+  "output": "CMakeFiles/restaurant_sim.dir/src/view/LogView.cpp.o"
+},
+{
+  "directory": "/home/waleedqamar/Documents/OS_project/build",
+  "command": "/usr/bin/c++  -I/home/waleedqamar/Documents/OS_project/src -I/home/waleedqamar/Documents/OS_project/external/imgui -I/home/waleedqamar/Documents/OS_project/external/imgui/backends -std=gnu++20 -o CMakeFiles/restaurant_sim.dir/external/imgui/imgui.cpp.o -c /home/waleedqamar/Documents/OS_project/external/imgui/imgui.cpp",
+  "file": "/home/waleedqamar/Documents/OS_project/external/imgui/imgui.cpp",
+  "output": "CMakeFiles/restaurant_sim.dir/external/imgui/imgui.cpp.o"
+},
+{
+  "directory": "/home/waleedqamar/Documents/OS_project/build",
+  "command": "/usr/bin/c++  -I/home/waleedqamar/Documents/OS_project/src -I/home/waleedqamar/Documents/OS_project/external/imgui -I/home/waleedqamar/Documents/OS_project/external/imgui/backends -std=gnu++20 -o CMakeFiles/restaurant_sim.dir/external/imgui/imgui_demo.cpp.o -c /home/waleedqamar/Documents/OS_project/external/imgui/imgui_demo.cpp",
+  "file": "/home/waleedqamar/Documents/OS_project/external/imgui/imgui_demo.cpp",
+  "output": "CMakeFiles/restaurant_sim.dir/external/imgui/imgui_demo.cpp.o"
+},
+{
+  "directory": "/home/waleedqamar/Documents/OS_project/build",
+  "command": "/usr/bin/c++  -I/home/waleedqamar/Documents/OS_project/src -I/home/waleedqamar/Documents/OS_project/external/imgui -I/home/waleedqamar/Documents/OS_project/external/imgui/backends -std=gnu++20 -o CMakeFiles/restaurant_sim.dir/external/imgui/imgui_draw.cpp.o -c /home/waleedqamar/Documents/OS_project/external/imgui/imgui_draw.cpp",
+  "file": "/home/waleedqamar/Documents/OS_project/external/imgui/imgui_draw.cpp",
+  "output": "CMakeFiles/restaurant_sim.dir/external/imgui/imgui_draw.cpp.o"
+},
+{
+  "directory": "/home/waleedqamar/Documents/OS_project/build",
+  "command": "/usr/bin/c++  -I/home/waleedqamar/Documents/OS_project/src -I/home/waleedqamar/Documents/OS_project/external/imgui -I/home/waleedqamar/Documents/OS_project/external/imgui/backends -std=gnu++20 -o CMakeFiles/restaurant_sim.dir/external/imgui/imgui_tables.cpp.o -c /home/waleedqamar/Documents/OS_project/external/imgui/imgui_tables.cpp",
+  "file": "/home/waleedqamar/Documents/OS_project/external/imgui/imgui_tables.cpp",
+  "output": "CMakeFiles/restaurant_sim.dir/external/imgui/imgui_tables.cpp.o"
+},
+{
+  "directory": "/home/waleedqamar/Documents/OS_project/build",
+  "command": "/usr/bin/c++  -I/home/waleedqamar/Documents/OS_project/src -I/home/waleedqamar/Documents/OS_project/external/imgui -I/home/waleedqamar/Documents/OS_project/external/imgui/backends -std=gnu++20 -o CMakeFiles/restaurant_sim.dir/external/imgui/imgui_widgets.cpp.o -c /home/waleedqamar/Documents/OS_project/external/imgui/imgui_widgets.cpp",
+  "file": "/home/waleedqamar/Documents/OS_project/external/imgui/imgui_widgets.cpp",
+  "output": "CMakeFiles/restaurant_sim.dir/external/imgui/imgui_widgets.cpp.o"
+},
+{
+  "directory": "/home/waleedqamar/Documents/OS_project/build",
+  "command": "/usr/bin/c++  -I/home/waleedqamar/Documents/OS_project/src -I/home/waleedqamar/Documents/OS_project/external/imgui -I/home/waleedqamar/Documents/OS_project/external/imgui/backends -std=gnu++20 -o CMakeFiles/restaurant_sim.dir/external/imgui/backends/imgui_impl_glfw.cpp.o -c /home/waleedqamar/Documents/OS_project/external/imgui/backends/imgui_impl_glfw.cpp",
+  "file": "/home/waleedqamar/Documents/OS_project/external/imgui/backends/imgui_impl_glfw.cpp",
+  "output": "CMakeFiles/restaurant_sim.dir/external/imgui/backends/imgui_impl_glfw.cpp.o"
+},
+{
+  "directory": "/home/waleedqamar/Documents/OS_project/build",
+  "command": "/usr/bin/c++  -I/home/waleedqamar/Documents/OS_project/src -I/home/waleedqamar/Documents/OS_project/external/imgui -I/home/waleedqamar/Documents/OS_project/external/imgui/backends -std=gnu++20 -o CMakeFiles/restaurant_sim.dir/external/imgui/backends/imgui_impl_opengl3.cpp.o -c /home/waleedqamar/Documents/OS_project/external/imgui/backends/imgui_impl_opengl3.cpp",
+  "file": "/home/waleedqamar/Documents/OS_project/external/imgui/backends/imgui_impl_opengl3.cpp",
+  "output": "CMakeFiles/restaurant_sim.dir/external/imgui/backends/imgui_impl_opengl3.cpp.o"
+},
+{
+  "directory": "/home/waleedqamar/Documents/OS_project/build",
+  "command": "/usr/bin/c++  -I/home/waleedqamar/Documents/OS_project/src -I/home/waleedqamar/Documents/OS_project/external/imgui -I/home/waleedqamar/Documents/OS_project/external/imgui/backends -std=gnu++20 -o CMakeFiles/restaurant_tests.dir/tests/test_scheduler.cpp.o -c /home/waleedqamar/Documents/OS_project/tests/test_scheduler.cpp",
+  "file": "/home/waleedqamar/Documents/OS_project/tests/test_scheduler.cpp",
+  "output": "CMakeFiles/restaurant_tests.dir/tests/test_scheduler.cpp.o"
+},
+{
+  "directory": "/home/waleedqamar/Documents/OS_project/build",
+  "command": "/usr/bin/c++  -I/home/waleedqamar/Documents/OS_project/src -I/home/waleedqamar/Documents/OS_project/external/imgui -I/home/waleedqamar/Documents/OS_project/external/imgui/backends -std=gnu++20 -o CMakeFiles/restaurant_tests.dir/tests/test_synchronization.cpp.o -c /home/waleedqamar/Documents/OS_project/tests/test_synchronization.cpp",
+  "file": "/home/waleedqamar/Documents/OS_project/tests/test_synchronization.cpp",
+  "output": "CMakeFiles/restaurant_tests.dir/tests/test_synchronization.cpp.o"
+},
+{
+  "directory": "/home/waleedqamar/Documents/OS_project/build",
+  "command": "/usr/bin/c++  -I/home/waleedqamar/Documents/OS_project/src -I/home/waleedqamar/Documents/OS_project/external/imgui -I/home/waleedqamar/Documents/OS_project/external/imgui/backends -std=gnu++20 -o CMakeFiles/restaurant_tests.dir/tests/test_integration.cpp.o -c /home/waleedqamar/Documents/OS_project/tests/test_integration.cpp",
+  "file": "/home/waleedqamar/Documents/OS_project/tests/test_integration.cpp",
+  "output": "CMakeFiles/restaurant_tests.dir/tests/test_integration.cpp.o"
+},
+{
+  "directory": "/home/waleedqamar/Documents/OS_project/build",
+  "command": "/usr/bin/c++  -I/home/waleedqamar/Documents/OS_project/src -I/home/waleedqamar/Documents/OS_project/external/imgui -I/home/waleedqamar/Documents/OS_project/external/imgui/backends -std=gnu++20 -o CMakeFiles/restaurant_tests.dir/tests/test_main.cpp.o -c /home/waleedqamar/Documents/OS_project/tests/test_main.cpp",
+  "file": "/home/waleedqamar/Documents/OS_project/tests/test_main.cpp",
+  "output": "CMakeFiles/restaurant_tests.dir/tests/test_main.cpp.o"
+}
+]
