@@ -98,3 +98,5 @@ The test suite covers:
 ## 📝 License
 
 This project was developed as an Operating Systems lab assignment.
+This project uses Dear ImGui (included in external/imgui)
+
